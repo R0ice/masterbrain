@@ -1,0 +1,15 @@
+{
+  "name": "masterbrain",
+  "version": "0.1.0",
+  "description": "Parallel-fanout LLM router with tournament synthesis across 12 free-tier providers.",
+  "main": "masterbrain.js",
+  "scripts": {
+    "start": "node masterbrain.js"
+  },
+  "keywords": ["llm", "router", "multi-provider", "groq", "gemini", "mistral", "cohere", "ai-orchestration"],
+  "author": "Seth Rice <R0ice@r0ice.com> (https://r0ice.com/portfolio)",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18"
+  }
+}
